@@ -1,0 +1,69 @@
+/*
+ * Visual Direction: Drafting Paper & Blueprint Ink
+ * Palette: Cool-slate drafting neutrals + single Blueprint Navy accent (#0F4C81)
+ * Typography: Plus Jakarta Sans (UI & prose) + JetBrains Mono (formulas, code, shortcuts)
+ * Layout: Full-viewport 1px-ruled workbench centering the elevated editing sheet
+ * Principle: Tactile paper sheet over drafting canvas; controls stay crisp and subordinate
+ */
+
+@import "tailwindcss";
+
+@theme {
+  /* Reset default Tailwind namespaces to prevent stock AI defaults from leaking */
+  --color-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+
+  /* Brand-tinted neutral palette (OKLCH with subtle cool-slate chroma 0.004-0.018) */
+  --color-canvas: oklch(97.2% 0.004 245);
+  --color-surface: oklch(100% 0 0);
+  --color-surface-subtle: oklch(95.4% 0.005 246);
+  --color-surface-hover: oklch(93.4% 0.006 246);
+  --color-ink: oklch(21% 0.018 258);
+  --color-ink-secondary: oklch(34% 0.016 256);
+  --color-ink-muted: oklch(46% 0.015 255);
+  --color-border: oklch(90.5% 0.007 248);
+  --color-border-strong: oklch(82% 0.01 248);
+
+  /* Single restrained accent: Blueprint Navy (#0F4C81) */
+  --color-accent: oklch(41.5% 0.095 246);
+  --color-accent-hover: oklch(35% 0.09 246);
+  --color-accent-soft: oklch(94.8% 0.018 246);
+  --color-accent-border: oklch(80% 0.045 246);
+  --color-on-accent: oklch(99% 0.002 246);
+
+  /* Semantic status colors */
+  --color-success: oklch(44% 0.11 150);
+  --color-success-soft: oklch(95.5% 0.024 150);
+  --color-danger: oklch(48% 0.16 25);
+  --color-danger-soft: oklch(96% 0.022 25);
+  --color-warning: oklch(52% 0.13 55);
+  --color-warning-soft: oklch(96% 0.025 70);
+
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Concentric corner radii (outer 12px -> mid 8px -> inner 6px -> keycap 4px) */
+  --radius-none: 0px;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Soft surface-tinted layered shadows strictly for elevated sheets & overlays */
+  --shadow-sheet: 0 1px 2px oklch(21% 0.018 258 / 0.04), 0 8px 24px -8px oklch(21% 0.018 258 / 0.06);
+  --shadow-overlay: 0 2px 6px oklch(21% 0.018 258 / 0.06), 0 16px 36px -8px oklch(21% 0.018 258 / 0.14);
+}
+
+:root {
+  --background: var(--color-canvas);
+  --foreground: var(--color-ink);
+  --card: var(--color-surface);
+  --primary: var(--color-accent);
+  --muted: var(--color-surface-subtle);
+  --border: var(--color-border);
+  --ring: var(--color-accent);
+  --destructive: var(--color-danger);
+}

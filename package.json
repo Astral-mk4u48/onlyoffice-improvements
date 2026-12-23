@@ -1,0 +1,41 @@
+{
+  "name": "onlyoffice-improvements",
+  "version": "1.0.0",
+  "description": "Multi-format open-source office workspace with live room collaboration, formula spreadsheet engine, slide deck studio, and validated PDF/OOXML export.",
+  "author": "Pavan <Pavan.sankiliraj@gmail.com>",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "@tabler/icons-react": "^3.31.0",
+    "jszip": "^3.10.1",
+    "next": "^15.3.2",
+    "pdf-lib": "^1.17.1",
+    "pino": "^9.6.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@tailwindcss/postcss": "4.1.6",
+    "@types/node": "^22.15.17",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "eslint": "^9.26.0",
+    "eslint-config-next": "^15.3.2",
+    "tailwindcss": "4.1.6",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}
